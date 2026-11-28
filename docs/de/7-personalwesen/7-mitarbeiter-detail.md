@@ -56,6 +56,14 @@ Im Tab **Dokumente** verwalten Sie dem Mitarbeiter zugeordnete Dateien und Unter
 - Hochladen neuer Dokumente per Drag & Drop oder Dateiauswahl
 - Herunterladen und Löschen vorhandener Dokumente
 
+## Tab: Gehalt
+
+Im Tab **Gehalt** erfassen Sie Grundgehalt, Stundensatz, Arbeitgeberanteil und Gehaltsbestandteile und sehen die monatlichen Personalkosten des Mitarbeiters. Der Tab hat eine eigene Berechtigung. Details unter [Gehalt und Personalkosten](10-gehalt-und-personalkosten.md).
+
+## Tab: Personalakte
+
+Im Tab **Personalakte** liegen die Dokumente des Mitarbeiters mit Dokumentart, Prüfstatus und Aufbewahrungsfrist. Details unter [Personalakte](11-personalakte.md).
+
 ## Tab: Überstunden
 
 Im Tab **Überstunden** sehen Sie den Überstundenverlauf des Mitarbeiters:

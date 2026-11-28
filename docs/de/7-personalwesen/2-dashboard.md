@@ -45,6 +45,14 @@ Zusammenfassung der Überstundensalden im Team:
 - Mitarbeiter mit den höchsten Plusstunden
 - Mitarbeiter mit Minusstunden
 
+### Personalkosten
+
+Die Widgets **Personalkosten**, **Personalkosten pro Abteilung** und **Personalkosten pro Mitarbeiter** zeigen die monatlichen Personalkosten der beschäftigten Mitarbeiter. Sie sind nicht von Anfang an auf dem Dashboard und werden über das Stiftsymbol hinzugefügt. Details unter [Gehalt und Personalkosten](10-gehalt-und-personalkosten.md).
+
+### Status der Personalakten
+
+Das Widget listet Mitarbeiter mit fehlenden Pflichtdokumenten und Mitarbeiter mit Dokumenten, deren Aufbewahrungsfrist abgelaufen ist. Details unter [Entgeltunterlagen](12-entgeltunterlagen.md).
+
 ## Weiterführende Themen
 
 - [Anwesenheitsübersicht](3-anwesenheit.md) - Tagesaktuelle Anwesenheit aller Mitarbeiter im Detail

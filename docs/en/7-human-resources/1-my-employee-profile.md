@@ -10,6 +10,10 @@ In the **My Employee Profile** section you view and edit your own employee profi
 
 2. You can see your personal data, working hours and absences.
 
+## Personnel File
+
+The **Personnel file** tab shows your own documents. You can download them and submit new ones for review with **Upload**. See [Personnel File](11-personnel-file.md).
+
 ## Edit Your Profile
 
 1. Click **Edit** to adjust your data.

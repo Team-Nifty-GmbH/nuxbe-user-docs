@@ -37,6 +37,10 @@ Im Bereich Abwesenheiten sehen Sie:
 - **Genommene Urlaubstage** - Bereits genommene Urlaubstage im laufenden Jahr
 - **Laufende Anträge** - Aktuelle Abwesenheitsanträge und deren Status (beantragt, genehmigt, abgelehnt)
 
+## Personalakte
+
+Im Tab **Personalakte** sehen Sie Ihre eigenen Dokumente, laden sie herunter und reichen über **Hochladen** neue Dokumente zur Prüfung ein. Details unter [Personalakte](11-personalakte.md).
+
 ## Profil bearbeiten
 
 1. Klicken Sie auf **Bearbeiten**, um Ihre Daten anzupassen.
