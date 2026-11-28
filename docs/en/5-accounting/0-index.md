@@ -48,6 +48,7 @@ The table contains the following columns:
 - [Transfers](7-transfers.md) - Process bank transfers
 - [Payment Runs](8-payment-runs.md) - Process batch payments
 - [Payment Run Preview](9-payment-run-preview.md) - Preview payments before executing
+- [Offsetting in Payment Runs](10-offsetting-in-payment-runs.md): offset a supplier's credit notes against their invoices
 
 ## Related Topics
 

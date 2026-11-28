@@ -38,6 +38,7 @@ Die Bereiche der Buchhaltung greifen eng ineinander:
 - [Überweisungen](7-ueberweisungen.md) - SEPA-Überweisungen verwalten
 - [Zahlungsläufe](8-zahlungslaeufe.md) - Sammelzahlungen verarbeiten und SEPA-Dateien exportieren
 - [Zahlungslauf-Vorschau](9-zahlungslauf-vorschau.md) - Zahlungen vor dem Ausführen prüfen und auswählen
+- [Verrechnung im Zahlungslauf](10-verrechnung-im-zahlungslauf.md): Gutschriften eines Lieferanten mit seinen Rechnungen verrechnen
 
 ## Weiterführende Themen
 

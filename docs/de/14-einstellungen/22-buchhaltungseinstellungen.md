@@ -31,6 +31,14 @@ Voraussetzungen für automatischen Versand:
 - E-Mail-Adresse des Kunden ist hinterlegt
 - Mahntexte für entsprechende Stufe sind angelegt
 
+### Verrechnungskonto
+
+**Verrechnungskonto** ist das Buchungskonto, über das Nuxbe vollständig verrechnete Positionen eines Zahlungslaufs ausgleicht. Deckt eine Gutschrift die Rechnungen eines Lieferanten genau ab, bleibt nichts zu überweisen. Nuxbe bucht dann jeden Beleg zwischen dem Aufwandskonto des Kontakts und diesem Konto.
+
+Ohne Verrechnungskonto lehnt Nuxbe solche Positionen ab. Details unter [Verrechnung im Zahlungslauf](../5-buchhaltung/10-verrechnung-im-zahlungslauf.md).
+
+![Feld Verrechnungskonto in den Buchhaltungseinstellungen](../screenshots/242-buchhaltungseinstellungen-verrechnungskonto.jpg)
+
 ## Einstellungen anpassen
 
 1. Aktivieren oder deaktivieren Sie die gewünschten Optionen durch Umschalten der Schalter.
@@ -52,3 +60,4 @@ Für einen effizienten Buchhaltungsworkflow empfehlen wir:
 - [Transaktionen](../5-buchhaltung/4-transaktionen.md) - Transaktionszuordnung verwalten
 - [Mahneinstellungen](24-mahneinstellungen.md) - Mahnwesen konfigurieren
 - [Mahntexte](23-mahntexte.md) - Mahntexte verwalten
+- [Verrechnung im Zahlungslauf](../5-buchhaltung/10-verrechnung-im-zahlungslauf.md): Gutschriften im Zahlungslauf verrechnen
