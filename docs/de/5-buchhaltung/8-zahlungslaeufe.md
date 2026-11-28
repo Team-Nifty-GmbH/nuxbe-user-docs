@@ -27,17 +27,24 @@ Im Bereich **Zahlungsläufe** fassen Sie mehrere Lastschriften oder Überweisung
 
 ## Neuen Zahlungslauf erstellen
 
-1. Klicken Sie auf **Neu**.
-2. Wählen Sie den Typ des Zahlungslaufs (Lastschrift oder Überweisung).
-3. Wählen Sie die Zahlungen aus, die in den Lauf aufgenommen werden sollen.
-4. Klicken Sie auf **Speichern**.
+Einen Zahlungslauf legen Sie aus der Liste der offenen Belege an.
+
+1. Navigieren Sie zu **Buchhaltung > Überweisung** oder **Buchhaltung > Lastschrift**.
+2. Markieren Sie die Belege, die in den Lauf sollen.
+3. Öffnen Sie das Menü der markierten Zeilen und klicken Sie auf **Zahlungslauf erstellen**.
+4. Prüfen Sie die [Zahlungslauf-Vorschau](9-zahlungslauf-vorschau.md) und klicken Sie dort auf **Zahlungslauf erstellen**.
+
+Nuxbe fasst die Belege je Empfänger zu Positionen zusammen und verrechnet offene Gutschriften. Siehe [Verrechnung im Zahlungslauf](10-verrechnung-im-zahlungslauf.md).
 
 ## Zahlungslauf prüfen und ausführen
 
-1. Öffnen Sie den gewünschten Zahlungslauf, um die [Zahlungslauf-Vorschau](9-zahlungslauf-vorschau.md) zu sehen.
-2. Prüfen Sie alle enthaltenen Zahlungen auf Richtigkeit (Beträge, Empfänger, IBANs).
-3. Wählen Sie die gewünschten Zahlungen aus oder ab.
-4. Klicken Sie auf **Ausführen**, um den Zahlungslauf abzuschließen.
+1. Klicken Sie beim gewünschten Zahlungslauf auf **Bearbeiten**.
+2. Der Dialog zeigt jede Position mit Empfänger, IBAN und Betrag, darunter ihre Belege. Mit **Löschen** nehmen Sie einen Beleg heraus, mit **Anzeigen** öffnen Sie ihn.
+
+   ![Dialog Zahlungslauf ausführen mit Positionen und Belegen](../screenshots/240-zahlungslauf-ausfuehren-positionen.jpg)
+
+3. Wählen Sie das **Konto** und das **Ausführungsdatum**.
+4. Klicken Sie auf **Zahlungslauf ausführen**.
 
 ## SEPA-XML-Datei exportieren
 
@@ -54,6 +61,7 @@ Alle durchgeführten Zahlungsläufe werden mit Datum, Typ, Anzahl der Zahlungen 
 ## Weiterführende Themen
 
 - [Zahlungslauf-Vorschau](9-zahlungslauf-vorschau.md) - Zahlungen vor dem Ausführen im Detail prüfen
+- [Verrechnung im Zahlungslauf](10-verrechnung-im-zahlungslauf.md): Gutschriften mit Rechnungen verrechnen
 - [Lastschriften](6-lastschriften.md) - Einzelne Lastschriften verwalten
 - [Überweisungen](7-ueberweisungen.md) - Einzelne Überweisungen verwalten
 - [Buchhaltung](0-index.md) - Zurück zur Buchhaltungsübersicht
