@@ -8,6 +8,7 @@ Navigate to **Products** via the sidebar. The submenu contains:
 
 - **Products** - Complete product catalogue
 - **Serial Numbers** - Serial number management
+- **Expiring Stock** - Stock whose lot expires soon
 
 ## Product List
 
@@ -34,6 +35,8 @@ The table contains typical columns such as:
 - [Manage Products](1-manage-products.md) - Product list, search and filters
 - [Serial Numbers](2-serial-numbers.md) - Manage serial numbers
 - [Product Details](3-product-detail.md) - Detail view of a product
+- [Stock](4-stock.md) - View, post and transfer stock
+- [Lots and Expiring Stock](5-lots.md) - Create and block lots, check expiry dates
 
 ## Related Topics
 

@@ -25,9 +25,9 @@ Auftragsarten definieren die verschiedenen Dokumenttypen im System wie Angebot, 
    - **E-Mail-Vorlage** - Wählen Sie eine Vorlage für automatische E-Mails
    - **Kopfzeile** - Optionaler Text für die Dokumentenkopfzeile. Unterstützt [Editor-Variablen](../1-erste-schritte/6-editor-variablen.md).
    - **Fußzeile** - Optionaler Text für die Dokumentenfußzeile. Unterstützt [Editor-Variablen](../1-erste-schritte/6-editor-variablen.md).
-   - **Drucklayouts** - Wählen Sie die zu verwendenden Druckvorlagen
-   - **Lagerbuchung Drucklayouts** - Layouts für Lagerbuchungen nach Dokumenterstellung
-   - **Lagerreservierung Drucklayouts** - Layouts für Lagerreservierungen
+   - **Druckvorlagen** - Wählen Sie die Belege, die Aufträge dieser Art anbieten
+   - **Bestand buchen** - Belege, bei deren Erstellung Nuxbe den Bestand ausbucht oder einbucht
+   - **Bestand reservieren** - Belege, bei deren Erstellung Nuxbe den Bestand nur reserviert. Steht ein Beleg in beiden Feldern, gilt **Bestand buchen**.
    - **Ist aktiv** - Aktivieren Sie die Auftragsart zur Nutzung
    - **Ist versteckt** - Verbergen Sie die Auftragsart in Übersichten
    - **In Sidebar sichtbar** - Zeigen Sie die Auftragsart in der Navigation an
@@ -67,7 +67,7 @@ Manche Auftragsarten können automatisch Folgebelege erzeugen. Beispielsweise ka
 
 ### Lagerbuchungen
 
-Bei aktivierter Lagerbuchung werden bei Dokumenterstellung automatisch die Lagerbestände angepasst. Dies ist typischerweise für Lieferscheine und Rechnungen relevant.
+Erzeugen Sie einen Beleg, der unter **Bestand buchen** oder **Bestand reservieren** steht, bucht oder reserviert Nuxbe den Bestand aller Positionen. Typisch ist der Lieferschein unter **Bestand buchen** und die Auftragsbestätigung unter **Bestand reservieren**. Eine Vorschau bucht nichts. Die Einzelheiten stehen unter [Drucklayouts und Lagerbuchungen](../4-auftraege/7-drucklayouts.md).
 
 > **Wichtig:** Ändern Sie Auftragsarten-Einstellungen nur mit Bedacht. Änderungen können sich auf bestehende Workflows und Automatisierungen auswirken.
 

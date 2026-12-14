@@ -93,6 +93,7 @@ The settings are divided into the following categories:
 - [Product Properties](39-product-properties.md) - Product properties
 - [Serial Number Ranges](40-serial-number-ranges.md) - Serial number ranges
 - [Warehouses](41-warehouses.md) - Manage warehouses
+- [Storage Areas](59-storage-areas.md) - Manage storage areas
 
 ### Tickets
 

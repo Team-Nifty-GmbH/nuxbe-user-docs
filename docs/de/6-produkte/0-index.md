@@ -8,6 +8,7 @@ Navigieren Sie über die Sidebar zu **Produkte**. Das Untermenü enthält:
 
 - **Produkte** -- Vollständiger Produktkatalog mit Varianten, Preisen und Lagerbeständen
 - **Seriennummern** -- Verwaltung und Nachverfolgung von Seriennummern
+- **Ablaufender Bestand** -- Bestand, dessen Charge bald abläuft
 
 ## Funktionsumfang
 
@@ -50,12 +51,16 @@ Die Tabelle enthält typische Spalten wie:
 - [Produkte verwalten](1-produkte-verwalten.md) -- Produktliste, Suche, Filter und neues Produkt anlegen
 - [Seriennummern](2-seriennummern.md) -- Seriennummern verwalten und nachverfolgen
 - [Produktdetails](3-produkt-detail.md) -- Detailansicht eines Produkts mit allen Tabs
+- [Lagerbestand](4-lagerbestand.md) -- Bestand ansehen, buchen und umlagern
+- [Chargen und ablaufender Bestand](5-chargen.md) -- Chargen anlegen, sperren und Ablaufdaten prüfen
 
 ## Weiterführende Themen
 
 - [Aufträge](../4-auftraege/0-index.md) -- Produkte in Aufträgen verwenden
 - [Preislisten](../14-einstellungen/15-preislisten.md) -- Preislisten in den Einstellungen konfigurieren
 - [Lager](../14-einstellungen/41-lager.md) -- Lagerorte in den Einstellungen verwalten
+- [Lagerplätze](../14-einstellungen/59-lagerplaetze.md) -- Lagerplätze in den Einstellungen verwalten
+- [Drucklayouts und Lagerbuchungen](../4-auftraege/7-drucklayouts.md) -- Bestand über Belege buchen
 - [Produktoptionsgruppen](../14-einstellungen/38-produktoptionsgruppen.md) -- Optionsgruppen für Varianten konfigurieren
 - [Produkteigenschaften](../14-einstellungen/39-produkteigenschaften.md) -- Produkteigenschaften verwalten
 - [Seriennummernbereiche](../14-einstellungen/40-seriennummernbereiche.md) -- Seriennummernbereiche in den Einstellungen definieren

@@ -93,6 +93,7 @@ Die Einstellungen sind in folgende Kategorien unterteilt:
 - [Produkteigenschaften](39-produkteigenschaften.md) - Produkteigenschaften
 - [Seriennummernbereiche](40-seriennummernbereiche.md) - Seriennummernbereiche
 - [Lager](41-lager.md) - Lager verwalten
+- [Lagerplätze](59-lagerplaetze.md) - Lagerplätze verwalten
 
 ### Tickets
 

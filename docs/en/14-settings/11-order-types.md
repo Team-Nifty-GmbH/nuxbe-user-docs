@@ -19,8 +19,9 @@ Manage the different order types such as quotes, orders, invoices and credit not
 
 1. Click **New**.
 2. Enter a name, description and select the order category.
-3. Configure number ranges and assign print templates.
-4. Click **Save**.
+3. Configure number ranges and assign print templates under **Print Layouts**.
+4. Optionally select the layouts under **Post stock** and **Reserve stock**. Creating such a document posts or reserves the stock of all positions; if a layout is in both fields, Nuxbe posts. See [Print Layouts and Stock Postings](../4-orders/7-print-layouts.md).
+5. Click **Save**.
 
 ## Edit or Delete
 
