@@ -84,9 +84,9 @@ Im Abschnitt **Attribute** legen Sie weitere Eigenschaften fest:
 
 - **Ist aktiv** -- Produkt ist im System verwendbar und wird in Auswahllisten angezeigt
 - **Ist hervorgehoben** -- Produkt wird besonders hervorgehoben dargestellt (z. B. im Webshop)
-- **Ist NOS** -- Never-Out-of-Stock-Kennzeichnung: Das Produkt wird als immer verfügbar behandelt
+- **Ist NOS** -- Never-Out-of-Stock-Kennzeichnung: Fehlt Bestand, bucht Nuxbe das Produkt trotzdem aus und lässt den Bestand negativ werden
 - **In Webshop exportieren** -- Produkt wird in den angebundenen Webshop übertragen
-- **Ist Dienstleistung** -- Kennzeichnung als Dienstleistung statt physischem Produkt (kein Lagerbestand erforderlich)
+- **Ist Dienstleistung** -- Kennzeichnung als Dienstleistung statt physischem Produkt
 
 ### Zusätzliche Felder
 
@@ -154,20 +154,9 @@ Kundenspezifische Preise werden über die Zuweisung von Preislisten an Kontakte 
 
 ## Tab: Lagerbestand
 
-Im Tab **Lagerbestand** sehen Sie die aktuellen Bestände des Produkts in allen konfigurierten Lagern.
+Im Tab **Lagerbestand** sehen Sie links den Bestand des Produkts je Lager und rechts alle Bestandsbuchungen mit Lager, Lagerplatz, Charge und dem Bestand nach jeder Buchung. Von hier aus buchen Sie Bestand und lagern um. Die Einzelheiten stehen unter [Lagerbestand](4-lagerbestand.md).
 
-### Spalten der Bestandstabelle
-
-- **Lager** -- Name des Lagerorts
-- **Menge** -- Gesamtbestand im Lager
-- **Reserviert** -- Bereits für Aufträge reservierte Menge
-- **Verfügbar** -- Frei verfügbare Menge (Gesamtbestand abzüglich Reservierungen)
-
-### Lagerbewegungen
-
-Unterhalb der Bestandsübersicht finden Sie die Historie der Lagerbewegungen, die alle Zu- und Abgänge chronologisch auflistet.
-
-> **Hinweis:** Lagerorte werden in den [Einstellungen](../14-einstellungen/41-lager.md) konfiguriert. Für Dienstleistungen (Eigenschaft "Ist Dienstleistung") wird kein Lagerbestand geführt.
+> **Hinweis:** Lager und Lagerplätze werden in den Einstellungen unter [Lager](../14-einstellungen/41-lager.md) und [Lagerplätze](../14-einstellungen/59-lagerplaetze.md) konfiguriert.
 
 ## Tab: Medien
 

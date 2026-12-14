@@ -1,59 +1,69 @@
 # Seriennummern
 
-Im Bereich **Seriennummern** verwalten und verfolgen Sie die Seriennummern Ihrer Produkte. Jede Seriennummer identifiziert ein einzelnes physisches Exemplar eines Produkts eindeutig.
+Eine Seriennummer kennzeichnet ein einzelnes Exemplar eines Produkts, zum Beispiel einen Akkuschrauber. Nuxbe speichert zu jeder Seriennummer das Produkt, die Hersteller-Seriennummer und die Adressen, an die das Exemplar gegangen ist.
 
 ## Übersicht
 
 1. Navigieren Sie zu **Produkte > Seriennummern**.
 
-   ![Seriennummernliste](../screenshots/32-seriennummern-liste.png)
+   ![Liste der Seriennummern mit Produkt Akku-Bohrschrauber BS 18, markiert die Schaltfläche Neu](../screenshots/282-seriennummern-liste.jpg)
 
-2. Die Tabelle zeigt alle erfassten Seriennummern mit folgenden Spalten:
-   - **Seriennummer** -- Die eindeutige Kennung des einzelnen Exemplars
-   - **Produkt** -- Das zugeordnete Produkt
-   - **Aufgegebenes Datum** -- Datum, an dem die Seriennummer ausgegeben wurde
-   - **Status** -- Aktueller Status der Seriennummer (z. B. verfügbar, zugewiesen, ausgeliefert)
+2. Die Tabelle zeigt diese Spalten:
+   - **ID**
+   - **Avatar**: das Bild des Produkts
+   - **Produkt**
+   - **Seriennummer**
+   - **Kontakte**: die Adressen, denen die Seriennummer zugeordnet ist, mit Menge
 
-## Wozu dienen Seriennummern?
+Suche, Filter und Sortierung funktionieren wie in allen Tabellen, siehe [Tabellen](../15-tabellen/0-index.md).
 
-Seriennummern ermöglichen die Nachverfolgung einzelner Produktexemplare über den gesamten Lebenszyklus hinweg:
+## Wie Seriennummern entstehen
 
-- **Wareneingang** -- Beim Eingang einer Lieferung werden Seriennummern erfasst und dem Produkt zugeordnet.
-- **Lagerung** -- Jede Seriennummer ist einem Lagerplatz zugeordnet.
-- **Auftragsabwicklung** -- Bei der Kommissionierung wird eine konkrete Seriennummer einer Auftragsposition zugewiesen.
-- **Kundenhistorie** -- Sie können jederzeit nachvollziehen, welcher Kunde welche Seriennummer erhalten hat.
-- **Service und Garantie** -- Bei Reklamationen oder Garantiefällen lässt sich das betroffene Exemplar anhand der Seriennummer identifizieren.
+Seriennummern entstehen auf zwei Wegen:
 
-## Seriennummern suchen
+- **Beim Buchen von Bestand.** Führt ein Produkt Seriennummern, fragt der Dialog **Neue Bestandsbuchung** im Reiter **Lagerbestand** zusätzlich nach Seriennummernbereich, Seriennummer und Hersteller-Seriennummer. Mit jeder Buchung legt Nuxbe die Seriennummer an. Siehe [Lagerbestand](4-lagerbestand.md).
+- **Von Hand in der Seriennummernliste**, etwa für Geräte, die ein Kunde schon besitzt.
 
-Nutzen Sie das Suchfeld oberhalb der Tabelle, um Seriennummern schnell zu finden. Die Suche berücksichtigt die Seriennummer selbst sowie den Produktnamen.
+Ob ein Produkt Seriennummern führt, wird beim Anlegen des Produkts über Import oder Schnittstelle festgelegt. In der Produktmaske gibt es dafür keinen Schalter.
 
-## Seriennummern filtern
+## Seriennummer von Hand anlegen
 
-- **Spaltenfilter** -- Filtern Sie gezielt nach Produkt, Status oder Datum, indem Sie die Filterzeile unterhalb der Spaltenüberschriften verwenden.
-- **Sortierung** -- Klicken Sie auf eine Spaltenüberschrift, um die Liste zu sortieren.
+1. Klicken Sie in **Produkte > Seriennummern** auf **Neu**.
+2. Füllen Sie den Dialog aus:
+   - **Produkt** (Pflicht). Variantenprodukte mit aktiven Varianten stehen nicht zur Auswahl, nur die Varianten selbst.
+   - **Seriennummer**
+   - **Hersteller-Seriennummer**
+   - **Hersteller-Seriennummer verwenden**: übernimmt die Hersteller-Seriennummer als Seriennummer
+   - **Einkaufspreis**
+   - **Adresse** (Pflicht): der Kunde, bei dem das Exemplar ist
+   - **Menge**: vorbelegt mit 1
+3. Klicken Sie auf **Speichern**.
 
-## Zuweisung zu Auftragspositionen
+![Dialog zum Anlegen einer Seriennummer für Akku-Bohrschrauber BS 18 mit Adresse Schreinerei Weißhaupt](../screenshots/287-seriennummer-anlegen.jpg)
 
-Wenn ein Produkt seriennummernpflichtig ist, wird bei der Auftragsabwicklung eine Seriennummer zugewiesen:
+Nuxbe legt dabei im Standardlager eine Bestandsbuchung mit Menge 0 an. Der Lagerbestand ändert sich also nicht.
 
-1. Öffnen Sie den entsprechenden Auftrag.
-2. Wählen Sie in der Auftragsposition die gewünschte Seriennummer aus.
-3. Nach dem Speichern ist die Seriennummer der Position und damit dem Kunden zugeordnet.
+> **Hinweis:** In Version 1.22.1 schließt **Abbrechen** diesen Dialog nicht. Laden Sie die Seite neu, wenn Sie ohne Speichern abbrechen möchten.
+
+## Seriennummer ansehen
+
+Klicken Sie in der Liste auf eine Zeile. Die Detailseite zeigt oben Produkt und Seriennummer und hat zwei Reiter:
+
+- **Allgemein**: die **Seriennummer**, darunter **Kunde** und **Menge** für jede zugeordnete Adresse sowie der Bereich **Dateien** für Rechnungen, Fotos oder Prüfberichte zu diesem Exemplar
+- **Kommentare**
+
+![Detailseite der Seriennummer BS18-00009 mit Kunde Bäckerei Müller und Menge 1](../screenshots/288-seriennummer-detail.jpg)
+
+Über **Bearbeiten** ändern Sie die Seriennummer.
+
+> **Hinweis:** In Version 1.22.1 zeigt die Seite nach **Speichern** eine Fehlermeldung. Die Änderung ist trotzdem gespeichert; laden Sie die Seite neu.
 
 ## Seriennummernbereiche
 
-Die Konfiguration von Seriennummernbereichen erfolgt in den Einstellungen. Dort definieren Sie:
-
-- Nummernformate und Präfixe
-- Automatische Vergabe oder manuelle Eingabe
-- Zuordnung zu Produkten oder Produktgruppen
-
-Weitere Informationen finden Sie unter [Seriennummernbereiche](../14-einstellungen/40-seriennummernbereiche.md).
+Fortlaufende Nummern mit Präfix und Länge legen Sie unter [Einstellungen > Seriennummernbereiche](../14-einstellungen/40-seriennummernbereiche.md) an. Bereiche, die einem Produkt zugeordnet sind, bietet der Dialog **Neue Bestandsbuchung** im Feld **Seriennummernbereich** an.
 
 ## Weiterführende Themen
 
-- [Produkte verwalten](1-produkte-verwalten.md) -- Zurück zum Produktkatalog
-- [Produktdetails](3-produkt-detail.md) -- Seriennummern im Kontext eines einzelnen Produkts
-- [Aufträge](../4-auftraege/0-index.md) -- Seriennummern in Aufträgen zuweisen
-- [Seriennummernbereiche](../14-einstellungen/40-seriennummernbereiche.md) -- Konfiguration in den Einstellungen
+- [Lagerbestand](4-lagerbestand.md)
+- [Produktdetails](3-produkt-detail.md)
+- [Seriennummernbereiche](../14-einstellungen/40-seriennummernbereiche.md)

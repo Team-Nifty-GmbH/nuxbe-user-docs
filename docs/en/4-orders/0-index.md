@@ -44,6 +44,7 @@ In the detail view you will find:
 - [Order Positions List](4-order-positions-list.md) - All positions across orders
 - [Order Types](5-order-types/0-index.md) - Details on each order type (quotes, orders, subscriptions, purchases, etc.)
 - [Create Documents](6-create-documents.md) - Turn a quote into an order, an order into a return, an invoice into a credit note
+- [Print Layouts and Stock Postings](7-print-layouts.md) - Which documents an order offers, preview and posting stock through documents
 
 ## Related Topics
 

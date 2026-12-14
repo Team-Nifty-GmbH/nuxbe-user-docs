@@ -25,7 +25,7 @@ The **General** tab contains the basic product data:
 
 - **Is Active** - Product is available for use
 - **Is Highlighted** - Product is highlighted in listings
-- **Is NOS** - Never-out-of-stock product
+- **Is NOS** - Never-out-of-stock product: if stock is missing, Nuxbe posts it out anyway and stock goes negative
 - **Export to Webshop** - Product is exported to the webshop
 - **Is Service** - Product is a service rather than a physical item
 
@@ -46,7 +46,7 @@ View and edit pricing information for the product.
 
 ### Stock
 
-Current stock levels and warehouse information.
+Stock per warehouse on the left, all stock postings with warehouse, storage area, lot and the running stock on the right. You post and transfer stock from here. See [Stock](4-stock.md).
 
 ### Media
 
