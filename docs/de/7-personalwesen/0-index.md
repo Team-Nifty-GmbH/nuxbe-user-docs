@@ -62,6 +62,9 @@ Die Tabelle enthält folgende Spalten:
 - [Mitarbeiterdetails](7-mitarbeiter-detail.md) - Detailansicht eines Mitarbeiters
 - [Mitarbeitertage](8-mitarbeitertage.md) - Tagesübersicht der Arbeitszeiten und Abwesenheiten
 - [Abwesenheitsantrag-Details](9-abwesenheitsantrag-detail.md) - Detailansicht eines Antrags
+- [Gehalt und Personalkosten](10-gehalt-und-personalkosten.md): Gehalt, Gehaltsbestandteile und monatliche Personalkosten
+- [Personalakte](11-personalakte.md): Dokumente mit Aufbewahrungsfrist, Prüfung und Versionen
+- [Entgeltunterlagen](12-entgeltunterlagen.md): Unterlagen nach § 8 BVV, Export für die Betriebsprüfung, unvollständige Akten
 
 ## Weiterführende Themen
 
@@ -73,3 +76,4 @@ Die Tabelle enthält folgende Spalten:
 - [Feiertage](../14-einstellungen/32-feiertage.md) - Feiertage konfigurieren
 - [Urlaubssperren](../14-einstellungen/33-urlaubssperren.md) - Urlaubssperren einrichten
 - [Urlaubsübertrag](../14-einstellungen/34-urlaubsuebertrag.md) - Urlaubsübertrag verwalten
+- [Dokumentarten](../14-einstellungen/58-dokumentarten.md): Dokumentarten der Personalakte einrichten

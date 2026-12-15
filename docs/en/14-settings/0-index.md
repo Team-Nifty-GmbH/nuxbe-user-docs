@@ -85,6 +85,7 @@ The settings are divided into the following categories:
 - [Vacation Carryover Rules](34-vacation-carryover-rules.md) - Vacation carryover rules
 - [Work Time Models](35-work-time-models.md) - Manage work time models
 - [Work Time Types](36-work-time-types.md) - Manage work time types
+- [Document Types](58-document-types.md): document types of the personnel file and payroll records
 
 ### Products
 

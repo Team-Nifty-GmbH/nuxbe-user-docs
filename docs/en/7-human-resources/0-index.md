@@ -49,3 +49,6 @@ The table contains the following columns:
 - [Employee Details](7-employee-detail.md) - Detail view of an employee
 - [Employee Days](8-employee-days.md) - Daily working hour summaries
 - [Absence Request Details](9-absence-request-detail.md) - Detail view of an absence request
+- [Salary and Personnel Costs](10-salary-and-personnel-costs.md): salary, salary components and monthly personnel costs
+- [Personnel File](11-personnel-file.md): documents with retention period, review and versions
+- [Payroll Records](12-payroll-records.md): records under § 8 BVV, audit export, incomplete personnel files

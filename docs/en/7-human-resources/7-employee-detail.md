@@ -31,6 +31,14 @@ Overview of all employment contracts for this employee.
 
 Attached files and documents (e.g. contracts, certificates).
 
+### Salary
+
+The **Salary** tab holds base salary, hourly rate, employer contribution rate and salary components and shows the monthly personnel costs of the employee. The tab has its own permission. See [Salary and Personnel Costs](10-salary-and-personnel-costs.md).
+
+### Personnel File
+
+The **Personnel file** tab holds the documents of the employee with document type, review state and retention period. See [Personnel File](11-personnel-file.md).
+
 ### Working Hours
 
 Recorded working hours for this employee.

@@ -85,6 +85,7 @@ Die Einstellungen sind in folgende Kategorien unterteilt:
 - [Urlaubsübertrag](34-urlaubsuebertrag.md) - Urlaubsübertrag-Regeln
 - [Arbeitszeitmodelle](35-arbeitszeitmodelle.md) - Arbeitszeitmodelle verwalten
 - [Arbeitszeittypen](36-arbeitszeittypen.md) - Arbeitszeittypen verwalten
+- [Dokumentarten](58-dokumentarten.md): Dokumentarten der Personalakte und Entgeltunterlagen
 
 ### Produkte
 
