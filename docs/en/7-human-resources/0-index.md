@@ -13,6 +13,7 @@ Navigate to **Human Resources** via the sidebar. The submenu contains the follow
 - **Employee Days** - Overview of working days
 - **Working Hours** - Recorded working hours of all employees
 - **Absence Requests** - Manage vacation and absence requests
+- **Work Time Surcharges** - Calculated night, Sunday and holiday surcharges of all employees
 
 ## Employee List
 
@@ -49,3 +50,4 @@ The table contains the following columns:
 - [Employee Details](7-employee-detail.md) - Detail view of an employee
 - [Employee Days](8-employee-days.md) - Daily working hour summaries
 - [Absence Request Details](9-absence-request-detail.md) - Detail view of an absence request
+- [Work Time Surcharges](10-work-time-surcharges.md) - Night, Sunday and holiday surcharges per month

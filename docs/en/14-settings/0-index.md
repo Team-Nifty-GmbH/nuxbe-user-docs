@@ -94,6 +94,7 @@ The settings are divided into the following categories:
 - [Serial Number Ranges](40-serial-number-ranges.md) - Serial number ranges
 - [Warehouses](41-warehouses.md) - Manage warehouses
 - [Storage Areas](59-storage-areas.md) - Manage storage areas
+- [Work Time Surcharge Types](60-work-time-surcharge-types.md) - Set up night, Sunday and holiday surcharges
 
 ### Tickets
 
