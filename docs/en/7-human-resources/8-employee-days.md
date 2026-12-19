@@ -15,7 +15,7 @@ The table shows the following columns:
 - **Employee > Name** - Employee name
 - **Date** - The working day
 - **Target Hours** - Contractually agreed hours for the day
-- **Actual Hours** - Actually worked hours
+- **Actual Hours** - Actually worked hours, minus an automatically deducted break (see [Work Time Models](../14-settings/35-work-time-models.md#automatic-breaks))
 - **Used Holiday Days** - Holiday days used on this date
 - **Used Sick Days** - Sick days recorded on this date
 - **Plus/Minus Overtime** - Difference between target and actual hours

@@ -12,7 +12,7 @@ Die Mitarbeitertage-Übersicht zeigt die täglichen Arbeitszeit- und Abwesenheit
    - **Mitarbeiter -> Name** - Name des Mitarbeiters
    - **Datum** - Der jeweilige Arbeitstag
    - **Zielstunden** - Soll-Arbeitszeit für diesen Tag (abgeleitet aus dem zugewiesenen Arbeitszeitmodell)
-   - **Ist-Stunden** - Tatsächlich geleistete Arbeitszeit an diesem Tag
+   - **Ist-Stunden** - Tatsächlich geleistete Arbeitszeit an diesem Tag, abzüglich einer automatisch abgezogenen Pause (siehe [Arbeitszeitmodelle](../14-einstellungen/35-arbeitszeitmodelle.md#automatischer-pausenabzug))
    - **Genutzte Urlaubstage** - Anzahl genutzter Urlaubstage (1,0 für einen ganzen Tag, 0,5 für einen halben Tag)
    - **Genutzte Krankheitstage** - Anzahl genutzter Krankheitstage
    - **Plus/Minus Überstunden** - Differenz zwischen Soll- und Ist-Stunden (positive Werte = Überstunden, negative Werte = Minusstunden)
