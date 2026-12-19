@@ -85,6 +85,26 @@ Die Pausenminuten werden von der Gesamtarbeitszeit abgezogen, aber als Anwesenhe
 - Einhaltung gesetzlicher Pausenregelungen
 - Zeiterfassungssysteme
 
+## Automatischer Pausenabzug
+
+Im Bereich **Automatischer Pausenabzug** legen Sie Pausenregeln fest, zum Beispiel nach dem Arbeitszeitgesetz:
+
+| Ab Stunden | Pause |
+|---|---|
+| 6 | 30 Minuten |
+| 9 | 45 Minuten |
+
+1. Klicken Sie auf **Pausenregel hinzufügen**.
+2. Tragen Sie unter **Ab Stunden** ein, ab welcher Arbeitszeit die Regel greift. Sie greift, sobald die Arbeitszeit diesen Wert überschreitet.
+3. Tragen Sie die Pause ein. Mit **Prozent der Arbeitszeit** wird der Wert als Prozentsatz der Arbeitszeit gelesen statt als feste Minutenzahl.
+4. Klicken Sie auf **Speichern**.
+
+Beim Abschluss eines Mitarbeitertages vergleicht nuxbe die gestempelte Pause mit der Regel. Ist sie kürzer, werden nur die fehlenden Minuten von den Ist Stunden abgezogen. Wer 10 Stunden anwesend war und 15 Minuten Pause gestempelt hat, bekommt 30 Minuten abgezogen. Reicht die gestempelte Pause, wird nichts abgezogen.
+
+Der Abzug drückt die Arbeitszeit nie unter die Schwelle einer Regel. Bei 6 Stunden 10 Minuten ohne Pause werden 10 Minuten abgezogen, der Tag zählt dann 6 Stunden.
+
+Der abgezogene Wert steht am Mitarbeitertag als **Automatisch abgezogene Pause**. Ohne Pausenregeln bleibt die Ist Zeit wie gestempelt.
+
 ## Zuordnung zu Mitarbeitern
 
 Arbeitszeitmodelle werden in den Mitarbeiterstammdaten zugeordnet. Ein Mitarbeiter kann über die Zeit verschiedene Arbeitszeitmodelle haben (z. B. Wechsel von Vollzeit zu Teilzeit).
