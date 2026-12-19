@@ -14,7 +14,7 @@ Die Tabelle zeigt alle Zuschlagsarten mit Name, Lohnart, Zuschlagsart, Prozentsa
    - **Zuschlagsart**: Nacht, Sonntag, Feiertag oder Datum.
    - **Prozentsatz**: Höhe des Zuschlags, zum Beispiel 25 für 25 %.
    - **Monat** und **Tag**: nur bei der Zuschlagsart Datum, zum Beispiel 12 und 24 für Heiligabend.
-   - **Von** und **Bis**: das Zeitfenster, in dem der Zuschlag gilt. Bei Nacht ist es Pflicht, bei den anderen Arten optional. Bleiben beide Felder leer, gilt der Zuschlag den ganzen Tag. Ein Fenster wie 20:00 bis 06:00 geht über Mitternacht.
+   - **Von** und **Bis**: das Zeitfenster, in dem der Zuschlag gilt. Bei Nacht ist es Pflicht, bei den anderen Arten optional. Füllen Sie beide Felder oder keines. Bleiben beide leer, gilt der Zuschlag den ganzen Tag. Ein Fenster wie 20:00 bis 06:00 geht über Mitternacht.
    - **Lohnart**: optional, die Lohnart Ihrer Lohnabrechnung. Sie erscheint in der Auswertung neben den Stunden.
    - **Steuerfrei (Sonntag, Feiertag, Nacht)**: markiert den Zuschlag als steuerfreien SFN Zuschlag.
    - **Ist Aktiv**: nur aktive Zuschlagsarten werden berechnet.
@@ -22,8 +22,8 @@ Die Tabelle zeigt alle Zuschlagsarten mit Name, Lohnart, Zuschlagsart, Prozentsa
 
 ## So rechnet nuxbe
 
-- Berechnet werden abgeschlossene Tagesarbeitszeiten eines Mitarbeiters. Pausen innerhalb der Arbeitszeit bekommen keinen Zuschlag.
-- Eine Arbeitszeit über Mitternacht wird auf beide Tage aufgeteilt, die Minuten zählen jeweils zu dem Tag, an dem sie gearbeitet wurden.
+- Berechnet werden abgeschlossene Tagesarbeitszeiten eines Mitarbeiters. Pausen innerhalb der Arbeitszeit und eine an der Arbeitszeit eingetragene Pausendauer bekommen keinen Zuschlag. Eine Pause, die das Arbeitszeitmodell automatisch abzieht, verringert die Zuschläge nicht.
+- Eine Arbeitszeit über Mitternacht zählt mit allen Zuschlägen zu dem Tag, an dem sie begonnen hat, so wie ihre Stunden am Mitarbeitertag. Welche Minuten einen Zuschlag bekommen, richtet sich trotzdem nach der Uhrzeit: von Sonntag 23:00 bis Montag 01:00 gibt es eine Stunde Sonntagszuschlag.
 - Feiertage kommen aus den [Feiertagen](32-feiertage.md). Es zählen ganztägige Feiertage, die für alle Standorte oder für den Standort des Mitarbeiters gelten.
 - Nachtzuschläge kommen zu den Tageszuschlägen hinzu. Wer am Sonntag um 22 Uhr arbeitet, bekommt Sonntags und Nachtzuschlag.
 - Innerhalb der Nachtzuschläge gilt für jede Minute nur der höchste Satz, ebenso innerhalb der Tageszuschläge (Sonntag, Feiertag, Datum). Ein Feiertag mit 125 % ersetzt also den Sonntagszuschlag mit 50 %, und der 25. Dezember mit 150 % ersetzt den Feiertagszuschlag.

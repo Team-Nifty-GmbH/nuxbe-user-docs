@@ -14,7 +14,7 @@ The table lists every surcharge type with name, wage type code, surcharge type, 
    - **Surcharge Type**: Night, Sunday, Holiday or Date.
    - **Percentage**: the rate, for example 25 for 25 %.
    - **Month** and **Day**: only for the type Date, for example 12 and 24 for Christmas Eve.
-   - **From** and **Until**: the time window the surcharge applies to. Required for Night, optional for the other types. Leave both empty for the whole day. A window like 20:00 until 06:00 runs over midnight.
+   - **From** and **Until**: the time window the surcharge applies to. Required for Night, optional for the other types. Fill in both fields or neither. Leave both empty for the whole day. A window like 20:00 until 06:00 runs over midnight.
    - **Wage Type Code**: optional, the wage type of your payroll software. It is shown next to the hours in the evaluation.
    - **Tax Free (Sunday, Holiday, Night)**: marks the surcharge as tax free.
    - **Is Active**: only active surcharge types are calculated.
@@ -22,8 +22,8 @@ The table lists every surcharge type with name, wage type code, surcharge type, 
 
 ## How nuxbe calculates
 
-- Finished daily work times of an employee are calculated. Pauses inside the work time earn no surcharge.
-- A work time over midnight is split, every minute counts for the day it was worked on.
+- Finished daily work times of an employee are calculated. Pauses inside the work time and a pause duration entered on the work time earn no surcharge. A break the work time model deducts automatically does not reduce the surcharges.
+- A work time over midnight counts with all its surcharges for the day it started on, like its hours on the employee day. The time of day still decides which minutes earn a surcharge: from Sunday 23:00 to Monday 01:00 one hour gets the Sunday surcharge.
 - Holidays come from [Holidays](32-holidays.md). Full day holidays for all locations or for the location of the employee count.
 - Night surcharges come on top of the day based ones. Working on a Sunday at 10 pm earns the Sunday and the night surcharge.
 - Within the night surcharges only the highest rate applies to a minute, the same holds within the day based ones (Sunday, Holiday, Date). A holiday at 125 % therefore replaces the Sunday surcharge at 50 %, and December 25th at 150 % replaces the holiday surcharge.
