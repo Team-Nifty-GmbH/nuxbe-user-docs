@@ -94,6 +94,7 @@ Die Einstellungen sind in folgende Kategorien unterteilt:
 - [Seriennummernbereiche](40-seriennummernbereiche.md) - Seriennummernbereiche
 - [Lager](41-lager.md) - Lager verwalten
 - [Lagerplätze](59-lagerplaetze.md) - Lagerplätze verwalten
+- [Zuschlagsarten](60-zuschlagsarten.md) - Nacht, Sonntags und Feiertagszuschläge einrichten
 
 ### Tickets
 

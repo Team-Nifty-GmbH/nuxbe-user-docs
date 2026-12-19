@@ -13,6 +13,7 @@ Navigieren Sie über die Sidebar zu **Personalwesen**. Das Untermenü enthält f
 - **Mitarbeitertage** - Tagesgenaue Auswertung von Soll- und Ist-Stunden, Urlaubstagen und Überstunden
 - **Arbeitszeiten** - Erfasste Arbeitszeiten aller Mitarbeiter mit Start-/Endzeiten und Pausen
 - **Abwesenheitsanträge** - Urlaubs- und Abwesenheitsanträge mit Genehmigungsworkflow
+- **Zuschläge** - Berechnete Nacht, Sonntags und Feiertagszuschläge aller Mitarbeiter
 
 ## Funktionsumfang
 
@@ -62,6 +63,7 @@ Die Tabelle enthält folgende Spalten:
 - [Mitarbeiterdetails](7-mitarbeiter-detail.md) - Detailansicht eines Mitarbeiters
 - [Mitarbeitertage](8-mitarbeitertage.md) - Tagesübersicht der Arbeitszeiten und Abwesenheiten
 - [Abwesenheitsantrag-Details](9-abwesenheitsantrag-detail.md) - Detailansicht eines Antrags
+- [Zuschläge](10-zuschlaege.md) - Nacht, Sonntags und Feiertagszuschläge je Monat
 
 ## Weiterführende Themen
 
